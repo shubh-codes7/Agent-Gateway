@@ -5,7 +5,8 @@ guardrails, budgets, a prompt registry, evals, async tracing and a dashboard. A 
 
 Built with **Next.js 16 (App Router, TypeScript)** and **Postgres + pgvector**. Nothing else is required: no Docker and no Redis.
 
-- Live: `<your live link>`
+- Live: https://agent-gateway-zliz.onrender.com/ 
+   id: admin | password: channel
 - Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ## Quick start (local)
